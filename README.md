@@ -1,16 +1,13 @@
-## Hi there 👋
+ ## Hi👋, I'm Jordan
 
-<!--
-**jsescobar2707/jsescobar2707** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### System engineer | Data Analyst | Cibersecurity Enthusiast 🐧
+💻 **Ingeniero de Sistemas en Indigital** \
+✏️ **Generador de contenido**\
+👓 **Geek empedernido** (aún se usa geek?)\
+🚗 **Fan de los autos, videojuegos y festivales de música**\
+👨‍👩‍👦 **En busca de ser el papá más feliz del mundo**
 
-Here are some ideas to get you started:
+### Vías de contacto
+[![Jordan Escobar](https://img.shields.io/badge/Jordan_Escobar-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jordan-escobar-4701021aa/)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+![GitHub commit activity](https://img.shields.io/github/commit-activity/m/jsescobar2707/jsescobar2707)
