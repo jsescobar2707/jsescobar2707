@@ -2,7 +2,7 @@
 
 ### System engineer | Data Analyst | Cibersecurity Enthusiast 🐧
 💻 **Ingeniero de Sistemas en Indigital** \
-✏️ **Generador de contenido**\
+✏️ **Amante de la tecnología**\
 👓 **Geek empedernido** (aún se usa geek?)\
 🚗 **Fan de los autos, videojuegos y festivales de música**\
 👨‍👩‍👦 **En busca de ser el papá más feliz del mundo**
