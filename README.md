@@ -1,4 +1,4 @@
- ## Hi👋, I'm Jordan
+ ## Hola👋, Soy Jordan Escobar
 
 ### System engineer | Data Analyst | Cibersecurity Enthusiast 🐧
 💻 **Ingeniero de Sistemas en Indigital** \
