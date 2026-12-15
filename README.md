@@ -1,7 +1,7 @@
  ## Hola, Soy Jordan Escobar
 
 ### System engineer | Data Analyst | Cybersecurity Enthusiast 🐧
-💻 **Ingeniero de Sistemas en Indigital** \
+💻 **Bachiller en Ingeniería de Sistemas** \
 ✏️ **Amante de los datos**\
 👓 **Geek empedernido** (aún se usa geek?)\
 🚗 **Fan de los autos, videojuegos y festivales de música**\
